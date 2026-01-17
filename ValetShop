@@ -1,0 +1,1304 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VALETSKIY SHOP ✦ Y2K SMM Услуги</title>
+    
+    <!-- Meta теги -->
+    <meta name="description" content="Valetskiy Shop - Y2K SMM услуги премиум класса. Накрутка всех соцсетей, продажа Telegram номеров, создание эдитов и сигн. Гарант 10% комиссия.">
+    <meta name="keywords" content="накрутка телеграм, вк накрутка, инстаграм накрутка, тикток накрутка, ютуб накрутка, продажа телеграм номеров, виртуальный номер, гарант сделок, создание эдитов, сигн на теле">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 fill=%22%23ff0000%22>✦</text></svg>">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'valet-red': '#FF0000',
+                        'valet-dark-red': '#CC0000',
+                        'valet-black': '#000000',
+                        'valet-gray': '#1A1A1A',
+                        'valet-pink': '#FF00FF',
+                        'valet-cyan': '#00FFFF',
+                        'valet-yellow': '#FFFF00',
+                        'valet-star': '#FFD700',
+                    },
+                    fontFamily: {
+                        'y2k': ['"Comic Sans MS"', 'cursive', 'sans-serif'],
+                        'digital': ['"Courier New"', 'monospace'],
+                        'impact': ['Impact', 'Haettenschweiler', 'sans-serif'],
+                    },
+                    animation: {
+                        'glitch': 'glitch 0.3s linear infinite',
+                        'neon': 'neon 1.5s ease-in-out infinite alternate',
+                        'pulse-star': 'pulse-star 2s infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'shimmer': 'shimmer 2s infinite',
+                    },
+                    keyframes: {
+                        glitch: {
+                            '0%, 100%': { transform: 'translate(0)' },
+                            '20%': { transform: 'translate(-2px, 2px)' },
+                            '40%': { transform: 'translate(-2px, -2px)' },
+                            '60%': { transform: 'translate(2px, 2px)' },
+                            '80%': { transform: 'translate(2px, -2px)' },
+                        },
+                        neon: {
+                            'from': { 
+                                'text-shadow': '0 0 10px #fff, 0 0 20px #fff, 0 0 30px #FF0000, 0 0 40px #FF0000',
+                                'filter': 'brightness(1.2)'
+                            },
+                            'to': { 
+                                'text-shadow': '0 0 5px #fff, 0 0 10px #fff, 0 0 15px #FF0000, 0 0 20px #FF0000',
+                                'filter': 'brightness(1)'
+                            },
+                        },
+                        'pulse-star': {
+                            '0%, 100%': { transform: 'scale(1)', opacity: '1' },
+                            '50%': { transform: 'scale(1.1)', opacity: '0.8' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' },
+                        }
+                    },
+                    backgroundImage: {
+                        'grid-pattern': 'linear-gradient(rgba(255,0,0,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,0,0,0.1) 1px, transparent 1px)',
+                        'star-gradient': 'linear-gradient(45deg, #FFD700, #FFA500, #FFD700)',
+                        'red-gradient': 'linear-gradient(45deg, #FF0000, #CC0000, #FF0000)',
+                        'black-gradient': 'linear-gradient(45deg, #000000, #1A1A1A, #000000)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- AOS Animate -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* Основные стили Y2K */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: #000000;
+            color: #FFFFFF;
+            font-family: 'Comic Neue', cursive;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        /* Y2K Grid Background */
+        .y2k-grid {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                linear-gradient(rgba(255, 0, 0, 0.1) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 0, 0, 0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: -2;
+            pointer-events: none;
+        }
+        
+        /* Glitch эффекты */
+        .glitch-text {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .glitch-text::before,
+        .glitch-text::after {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0.8;
+        }
+        
+        .glitch-text::before {
+            animation: glitch-1 2s infinite linear alternate-reverse;
+            color: #FF00FF;
+            z-index: -1;
+        }
+        
+        .glitch-text::after {
+            animation: glitch-2 3s infinite linear alternate-reverse;
+            color: #00FFFF;
+            z-index: -2;
+        }
+        
+        @keyframes glitch-1 {
+            0% { transform: translate(0); }
+            20% { transform: translate(-3px, 3px); }
+            40% { transform: translate(-3px, -3px); }
+            60% { transform: translate(3px, 3px); }
+            80% { transform: translate(3px, -3px); }
+            100% { transform: translate(0); }
+        }
+        
+        @keyframes glitch-2 {
+            0% { transform: translate(0); }
+            10% { transform: translate(2px, -2px); }
+            30% { transform: translate(-2px, 2px); }
+            50% { transform: translate(2px, 2px); }
+            70% { transform: translate(-2px, -2px); }
+            90% { transform: translate(2px, -2px); }
+            100% { transform: translate(0); }
+        }
+        
+        /* Y2K Cards */
+        .y2k-card {
+            background: linear-gradient(145deg, #1A1A1A, #000000);
+            border: 3px solid;
+            border-image: linear-gradient(45deg, #FF0000, #FF00FF, #00FFFF) 1;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .y2k-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transition: 0.5s;
+        }
+        
+        .y2k-card:hover::before {
+            left: 100%;
+        }
+        
+        .y2k-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 
+                0 10px 30px rgba(255, 0, 0, 0.4),
+                0 0 50px rgba(255, 0, 255, 0.2),
+                0 0 70px rgba(0, 255, 255, 0.1);
+        }
+        
+        /* Y2K Buttons */
+        .y2k-btn {
+            background: linear-gradient(45deg, #FF0000, #CC0000);
+            color: white;
+            border: 2px solid #FF0000;
+            padding: 12px 30px;
+            border-radius: 30px;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+        
+        .y2k-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+        
+        .y2k-btn:hover::before {
+            left: 100%;
+        }
+        
+        .y2k-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 
+                0 0 20px #FF0000,
+                0 0 40px rgba(255, 0, 0, 0.5);
+            background: linear-gradient(45deg, #CC0000, #FF0000);
+        }
+        
+        /* Star Elements */
+        .star-badge {
+            background: linear-gradient(45deg, #FFD700, #FFA500);
+            color: #000;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            animation: pulse-star 2s infinite;
+        }
+        
+        /* Social Icons Y2K */
+        .social-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            transition: all 0.3s;
+            border: 2px solid;
+        }
+        
+        .social-icon:hover {
+            transform: rotate(15deg) scale(1.2);
+        }
+        
+        .tg-icon { border-color: #0088CC; color: #0088CC; }
+        .inst-icon { border-color: #E1306C; color: #E1306C; }
+        .tt-icon { border-color: #000000; color: #000000; }
+        .vk-icon { border-color: #4C75A3; color: #4C75A3; }
+        .yt-icon { border-color: #FF0000; color: #FF0000; }
+        
+        /* Neon Text */
+        .neon-text {
+            text-shadow: 
+                0 0 5px #fff,
+                0 0 10px #fff,
+                0 0 20px #FF0000,
+                0 0 30px #FF0000,
+                0 0 40px #FF0000;
+            animation: neon 1.5s ease-in-out infinite alternate;
+        }
+        
+        /* Y2K Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #000000;
+            border: 1px solid #FF0000;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(45deg, #FF0000, #FF00FF);
+            border-radius: 6px;
+            border: 2px solid #000000;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(45deg, #FF00FF, #00FFFF);
+        }
+        
+        /* Loading Animation */
+        .loading-dots {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+        }
+        
+        .loading-dots span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #FF0000;
+            animation: loading 1.4s infinite ease-in-out;
+        }
+        
+        .loading-dots span:nth-child(1) { animation-delay: -0.32s; }
+        .loading-dots span:nth-child(2) { animation-delay: -0.16s; }
+        
+        @keyframes loading {
+            0%, 80%, 100% { transform: scale(0); opacity: 0; }
+            40% { transform: scale(1); opacity: 1; }
+        }
+        
+        /* Shimmer Effect */
+        .shimmer {
+            background: linear-gradient(90deg, #000000 25%, #FF0000 50%, #000000 75%);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+        
+        /* Popup Styles */
+        #popupOverlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: none;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            backdrop-filter: blur(10px);
+        }
+        
+        #popupContent {
+            background: linear-gradient(45deg, #000000, #1A1A1A);
+            border: 3px solid;
+            border-image: linear-gradient(45deg, #FF0000, #FF00FF) 1;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+            animation: popupShow 0.3s ease-out;
+        }
+        
+        @keyframes popupShow {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        
+        .popup-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #FF0000;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+        
+        .popup-close:hover {
+            background: #CC0000;
+            transform: rotate(90deg);
+        }
+        
+        /* Guarantee Badge */
+        .guarantee-badge {
+            background: linear-gradient(45deg, #00FF00, #00CC00);
+            color: #000;
+            padding: 10px 25px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            animation: neon 2s infinite alternate;
+        }
+        
+        /* Star Rating */
+        .star-rating {
+            color: #FFD700;
+            font-size: 20px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .y2k-btn {
+                padding: 10px 20px;
+                font-size: 14px;
+            }
+            
+            .social-icon {
+                width: 40px;
+                height: 40px;
+                font-size: 20px;
+            }
+            
+            #popupContent {
+                padding: 20px;
+                width: 95%;
+            }
+        }
+    </style>
+</head>
+<body class="relative">
+    
+    <!-- Y2K Grid Background -->
+    <div class="y2k-grid"></div>
+    
+    <!-- Floating Y2K Elements -->
+    <div class="fixed top-10 left-5 text-valet-pink text-3xl animate-bounce z-0 opacity-30">✦</div>
+    <div class="fixed top-20 right-10 text-valet-cyan text-4xl animate-pulse z-0 opacity-30">✧</div>
+    <div class="fixed bottom-10 left-10 text-valet-red text-5xl animate-spin z-0 opacity-30" style="animation-duration: 20s;">❖</div>
+    <div class="fixed bottom-20 right-5 text-valet-yellow text-3xl animate-float z-0 opacity-30">★</div>
+    <div class="fixed top-1/2 left-5 text-valet-pink text-2xl animate-pulse z-0 opacity-20">♡</div>
+    <div class="fixed top-1/2 right-5 text-valet-cyan text-2xl animate-pulse z-0 opacity-20" style="animation-delay: 0.5s;">✿</div>
+
+    <!-- POPUP ОКНО -->
+    <!-- <popup> -->
+    <div id="popupOverlay">
+        <div id="popupContent">
+            <button class="popup-close" onclick="closePopup()">×</button>
+            <div id="popupDynamicContent">
+                <!-- Контент будет загружен динамически -->
+            </div>
+        </div>
+    </div>
+    <!-- </popup> -->
+
+    <!-- Навигация -->
+    <nav class="sticky top-0 z-50 bg-black/90 backdrop-blur-md border-b-2 border-valet-red shadow-2xl">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <!-- Логотип -->
+                <div class="flex items-center space-x-3 cursor-pointer" onclick="scrollToTop()">
+                    <div class="w-12 h-12 bg-gradient-to-br from-valet-red to-valet-pink rounded-full flex items-center justify-center animate-pulse">
+                        <span class="text-2xl font-bold text-white">V</span>
+                    </div>
+                    <div>
+                        <div class="glitch-text text-2xl font-bold font-impact" data-text="VALETSKIY">VALETSKIY</div>
+                        <div class="text-valet-cyan text-sm tracking-widest font-digital">SHOP ✦ Y2K</div>
+                    </div>
+                </div>
+                
+                <!-- Навигационные ссылки -->
+                <div class="hidden md:flex space-x-6">
+                    <a href="#hero" class="y2k-text hover:text-valet-red transition-all duration-300 text-lg font-bold">ГЛАВНАЯ</a>
+                    <a href="#services" class="y2k-text hover:text-valet-pink transition-all duration-300 text-lg font-bold">УСЛУГИ</a>
+                    <a href="#numbers" class="y2k-text hover:text-valet-cyan transition-all duration-300 text-lg font-bold">НОМЕРА</a>
+                    <a href="#guarantor" class="y2k-text hover:text-valet-red transition-all duration-300 text-lg font-bold">ГАРАНТ</a>
+                    <a href="#edits" class="y2k-text hover:text-valet-pink transition-all duration-300 text-lg font-bold">ЭДИТЫ</a>
+                    <a href="#signs" class="y2k-text hover:text-valet-cyan transition-all duration-300 text-lg font-bold">СИГН</a>
+                    <a href="#reviews" class="y2k-text hover:text-valet-red transition-all duration-300 text-lg font-bold">ОТЗЫВЫ</a>
+                </div>
+                
+                <!-- Кнопка заказа -->
+                <button onclick="showOrderPopup('start')" class="y2k-btn">
+                    <i class="fas fa-bolt mr-2"></i>ЗАКАЗАТЬ
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой секция -->
+    <section id="hero" class="relative py-20 overflow-hidden">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right" data-aos-duration="1000">
+                    <div class="mb-6">
+                        <div class="text-valet-cyan font-digital mb-2 animate-pulse">✦ ДОБРО ПОЖАЛОВАТЬ В МИР Y2K ✦</div>
+                        <h1 class="text-5xl md:text-7xl font-bold mb-4">
+                            <span class="neon-text">VALETSKIY</span>
+                            <span class="text-white"> SHOP</span>
+                        </h1>
+                        <div class="text-2xl text-valet-pink mb-6 font-y2k">
+                            ✦ SMM УСЛУГИ В СТИЛЕ 2000-Х ✦
+                        </div>
+                    </div>
+                    
+                    <p class="text-lg mb-8 text-gray-300 leading-relaxed">
+                        Самый стильный Y2K магазин для продвижения в соцсетях! 
+                        Накрутка всех платформ, продажа Telegram номеров, создание эдитов 
+                        и сигн. Только премиум качество!
+                    </p>
+                    
+                    <!-- Гарантия -->
+                    <div class="mb-8">
+                        <div class="guarantee-badge inline-block mb-4">
+                            ⚡ 100% ГАРАНТИЯ НА ВСЕ УСЛУГИ ⚡
+                        </div>
+                    </div>
+                    
+                    <!-- Кнопки действий -->
+                    <div class="flex flex-wrap gap-4">
+                        <button onclick="showOrderPopup('start')" class="y2k-btn text-lg">
+                            <i class="fas fa-rocket mr-2"></i>НАЧАТЬ НАКРУТКУ
+                        </button>
+                        <a href="#services" class="border-2 border-valet-cyan text-valet-cyan px-8 py-3 rounded-lg font-bold hover:bg-valet-cyan/10 transition">
+                            УСЛУГИ
+                        </a>
+                    </div>
+                    
+                    <!-- Социальные сети -->
+                    <div class="mt-12">
+                        <p class="text-gray-400 mb-4">РАБОТАЕМ СО ВСЕМИ ПЛАТФОРМАМИ:</p>
+                        <div class="flex flex-wrap gap-4">
+                            <div class="social-icon tg-icon">
+                                <i class="fab fa-telegram"></i>
+                            </div>
+                            <div class="social-icon vk-icon">
+                                <i class="fab fa-vk"></i>
+                            </div>
+                            <div class="social-icon inst-icon">
+                                <i class="fab fa-instagram"></i>
+                            </div>
+                            <div class="social-icon tt-icon">
+                                <i class="fab fa-tiktok"></i>
+                            </div>
+                            <div class="social-icon yt-icon">
+                                <i class="fab fa-youtube"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Y2K Изображение -->
+                <div data-aos="fade-left" data-aos-duration="1000" class="relative">
+                    <div class="y2k-card p-6 rounded-3xl">
+                        <div class="relative">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80&blur=10" 
+                                 alt="Y2K Style"
+                                 class="w-full h-[400px] object-cover rounded-2xl opacity-50">
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="text-6xl mb-4">🚀</div>
+                                    <div class="text-3xl font-bold text-white">Y2K STYLE</div>
+                                    <div class="text-valet-pink mt-2">✦ МОДНО ✦ СТИЛЬНО ✦ ЭФФЕКТИВНО ✦</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Статистика -->
+                        <div class="grid grid-cols-3 gap-4 mt-6">
+                            <div class="text-center">
+                                <div class="digital-text text-2xl text-valet-red font-bold">5000+</div>
+                                <div class="text-sm text-gray-400">КЛИЕНТОВ</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="digital-text text-2xl text-valet-pink font-bold">100%</div>
+                                <div class="text-sm text-gray-400">ГАРАНТИЯ</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="digital-text text-2xl text-valet-cyan font-bold">24/7</div>
+                                <div class="text-sm text-gray-400">ПОДДЕРЖКА</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="py-20 bg-black/50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">
+                <span class="neon-text">УСЛУГИ</span>
+                <span class="text-white"> НАКРУТКИ</span>
+            </h2>
+            <p class="text-gray-400 text-center mb-12">Выберите платформу для продвижения</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-6 mb-12">
+                <!-- Telegram -->
+                <div class="y2k-card p-6 text-center">
+                    <div class="text-4xl mb-4 text-valet-red">✉️</div>
+                    <h3 class="text-xl font-bold mb-2">Telegram</h3>
+                    <p class="text-gray-400 mb-4">Каналы, группы, боты</p>
+                    <button onclick="showOrderPopup('telegram')" class="y2k-btn w-full">
+                        ВЫБРАТЬ
+                    </button>
+                </div>
+                
+                <!-- ВКонтакте -->
+                <div class="y2k-card p-6 text-center">
+                    <div class="text-4xl mb-4 text-valet-red">👥</div>
+                    <h3 class="text-xl font-bold mb-2">ВКонтакте</h3>
+                    <p class="text-gray-400 mb-4">Группы, паблики, профили</p>
+                    <button onclick="showOrderPopup('vk')" class="y2k-btn w-full">
+                        ВЫБРАТЬ
+                    </button>
+                </div>
+                
+                <!-- Instagram -->
+                <div class="y2k-card p-6 text-center">
+                    <div class="text-4xl mb-4 text-valet-red">📸</div>
+                    <h3 class="text-xl font-bold mb-2">Instagram</h3>
+                    <p class="text-gray-400 mb-4">Аккаунты, посты, stories</p>
+                    <button onclick="showOrderPopup('instagram')" class="y2k-btn w-full">
+                        ВЫБРАТЬ
+                    </button>
+                </div>
+                
+                <!-- TikTok -->
+                <div class="y2k-card p-6 text-center">
+                    <div class="text-4xl mb-4 text-valet-red">🎵</div>
+                    <h3 class="text-xl font-bold mb-2">TikTok</h3>
+                    <p class="text-gray-400 mb-4">Видео, аккаунты, лайки</p>
+                    <button onclick="showOrderPopup('tiktok')" class="y2k-btn w-full">
+                        ВЫБРАТЬ
+                    </button>
+                </div>
+                
+                <!-- YouTube -->
+                <div class="y2k-card p-6 text-center">
+                    <div class="text-4xl mb-4 text-valet-red">🎬</div>
+                    <h3 class="text-xl font-bold mb-2">YouTube</h3>
+                    <p class="text-gray-400 mb-4">Каналы, видео, просмотры</p>
+                    <button onclick="showOrderPopup('youtube')" class="y2k-btn w-full">
+                        ВЫБРАТЬ
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Скидки -->
+            <div class="text-center mb-8">
+                <div class="star-badge inline-block mb-4">
+                    ⭐ СКИДКИ ДЛЯ ВСЕХ ⭐
+                </div>
+                <p class="text-lg">
+                    <span class="text-valet-pink">✦ Новым клиентам: 5% ✦</span><br>
+                    <span class="text-valet-cyan">✦ Постоянным клиентам: 5% ✦</span><br>
+                    <span class="text-valet-yellow">✦ Накопительная система есть ✦</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Продажа номеров -->
+    <section id="numbers" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">
+                <span class="neon-text">ПРОДАЖА</span>
+                <span class="text-white"> TELEGRAM НОМЕРОВ</span>
+            </h2>
+            <p class="text-gray-400 text-center mb-12">Качественные номера для регистрации</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <!-- Виртуальный номер -->
+                <div class="y2k-card p-8 text-center">
+                    <div class="text-5xl mb-6">📱</div>
+                    <h3 class="text-2xl font-bold mb-4">ВИРТУАЛЬНЫЙ</h3>
+                    <div class="text-4xl font-bold mb-6 text-valet-red">100 ЗВЁЗД</div>
+                    <ul class="space-y-3 mb-8 text-left">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Для регистрации</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Полный доступ</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Подтверждение</li>
+                    </ul>
+                    <button onclick="orderService('Виртуальный номер', '100 звезд')" class="y2k-btn w-full">
+                        КУПИТЬ
+                    </button>
+                </div>
+                
+                <!-- Физический номер -->
+                <div class="y2k-card p-8 text-center relative">
+                    <div class="absolute -top-3 -right-3 bg-valet-red text-white px-4 py-1 rounded-full text-sm rotate-12">
+                        POPULAR
+                    </div>
+                    <div class="text-5xl mb-6">📞</div>
+                    <h3 class="text-2xl font-bold mb-4">ФИЗИЧЕСКИЙ</h3>
+                    <div class="text-4xl font-bold mb-6 text-valet-pink">300 ЗВЁЗД</div>
+                    <ul class="space-y-3 mb-8 text-left">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Настоящий номер</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Полная безопасность</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Долгосрочное использование</li>
+                    </ul>
+                    <button onclick="orderService('Физический номер', '300 звезд')" class="y2k-btn w-full">
+                        КУПИТЬ
+                    </button>
+                </div>
+                
+                <!-- С отлегой -->
+                <div class="y2k-card p-8 text-center">
+                    <div class="text-5xl mb-6">🔐</div>
+                    <h3 class="text-2xl font-bold mb-4">С ОТЛЕГОЙ</h3>
+                    <div class="text-4xl font-bold mb-6 text-valet-cyan">300 ЗВЁЗД</div>
+                    <ul class="space-y-3 mb-8 text-left">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> С готовой отлегой</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Максимальная защита</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i> Премиум качество</li>
+                    </ul>
+                    <button onclick="orderService('Номер с отлегой', '300 звезд')" class="y2k-btn w-full">
+                        КУПИТЬ
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Способ оплаты -->
+            <div class="text-center mt-12">
+                <div class="star-badge inline-block mb-4">
+                    💰 СПОСОБЫ ОПЛАТЫ 💰
+                </div>
+                <p class="text-lg">
+                    <span class="text-valet-yellow">✦ Оплата звёздами ✦</span><br>
+                    <span class="text-valet-cyan">✦ Переводом на карту ✦</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги гаранта -->
+    <section id="guarantor" class="py-20 bg-black/50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-4xl font-bold text-center mb-4">
+                    <span class="neon-text">УСЛУГИ</span>
+                    <span class="text-white"> ГАРАНТА</span>
+                </h2>
+                <p class="text-gray-400 text-center mb-12">Безопасные сделки с минимальной комиссией</p>
+                
+                <div class="y2k-card p-8">
+                    <div class="text-center mb-8">
+                        <div class="text-6xl mb-4">🛡️</div>
+                        <div class="text-3xl font-bold mb-4 text-valet-green">КОМИССИЯ ВСЕГО 10%</div>
+                        <p class="text-gray-300 mb-6">Гарант сделок для вашей безопасности</p>
+                        
+                        <div class="flex justify-center mb-8">
+                            <a href="https://t.me/podskovan" target="_blank" class="y2k-btn inline-flex items-center">
+                                <i class="fab fa-telegram mr-2"></i> @podskovan
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div class="text-center p-6 bg-black/30 rounded-xl">
+                            <div class="text-3xl mb-4">🔒</div>
+                            <h4 class="font-bold mb-2">БЕЗОПАСНОСТЬ</h4>
+                            <p class="text-sm text-gray-400">Защита от мошенников</p>
+                        </div>
+                        
+                        <div class="text-center p-6 bg-black/30 rounded-xl">
+                            <div class="text-3xl mb-4">⚡</div>
+                            <h4 class="font-bold mb-2">СКОРОСТЬ</h4>
+                            <p class="text-sm text-gray-400">Быстрое проведение</p>
+                        </div>
+                        
+                        <div class="text-center p-6 bg-black/30 rounded-xl">
+                            <div class="text-3xl mb-4">🤝</div>
+                            <h4 class="font-bold mb-2">ЧЕСТНОСТЬ</h4>
+                            <p class="text-sm text-gray-400">Объективное решение споров</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Эдиты -->
+    <section id="edits" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">
+                <span class="neon-text">СОЗДАНИЕ</span>
+                <span class="text-white"> ЭДИТОВ</span>
+            </h2>
+            <p class="text-gray-400 text-center mb-12">Профессиональный видеомонтаж в стиле Y2K</p>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="y2k-card p-8">
+                    <div class="text-center mb-8">
+                        <div class="text-6xl mb-4">🎬</div>
+                        <h3 class="text-2xl font-bold mb-4">ИНДИВИДУАЛЬНЫЕ ЭДИТЫ</h3>
+                        <p class="text-gray-300 mb-6">Создаем уникальный контент под ваш стиль</p>
+                        
+                        <div class="mb-8">
+                            <a href="https://t.me/editsbyvaletsky" target="_blank" class="y2k-btn inline-flex items-center mb-4">
+                                <i class="fab fa-telegram mr-2"></i> Примеры работ: @editsbyvaletsky
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <h4 class="font-bold mb-3 text-valet-pink">ЧТО МЫ ДЕЛАЕМ:</h4>
+                            <ul class="space-y-2 text-gray-300">
+                                <li class="flex items-center"><span class="text-valet-red mr-2">✦</span> Видеомонтаж</li>
+                                <li class="flex items-center"><span class="text-valet-red mr-2">✦</span> Анимацию</li>
+                                <li class="flex items-center"><span class="text-valet-red mr-2">✦</span> Эффекты Y2K</li>
+                                <li class="flex items-center"><span class="text-valet-red mr-2">✦</span> Цветокоррекцию</li>
+                                <li class="flex items-center"><span class="text-valet-red mr-2">✦</span> Саунд-дизайн</li>
+                            </ul>
+                        </div>
+                        
+                        <div>
+                            <h4 class="font-bold mb-3 text-valet-cyan">ПРЕИМУЩЕСТВА:</h4>
+                            <ul class="space-y-2 text-gray-300">
+                                <li class="flex items-center"><span class="text-valet-cyan mr-2">✦</span> Уникальный стиль</li>
+                                <li class="flex items-center"><span class="text-valet-cyan mr-2">✦</span> Быстрые сроки</li>
+                                <li class="flex items-center"><span class="text-valet-cyan mr-2">✦</span> Современные тренды</li>
+                                <li class="flex items-center"><span class="text-valet-cyan mr-2">✦</span> Индивидуальный подход</li>
+                                <li class="flex items-center"><span class="text-valet-cyan mr-2">✦</span> Качество 4K</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center mt-8">
+                        <button onclick="showOrderPopup('edits')" class="y2k-btn">
+                            <i class="fas fa-video mr-2"></i> ЗАКАЗАТЬ ЭДИТ
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сигн -->
+    <section id="signs" class="py-20 bg-black/50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">
+                <span class="neon-text">СОЗДАНИЕ</span>
+                <span class="text-white"> СИГН</span>
+            </h2>
+            <p class="text-gray-400 text-center mb-12">Уникальные сигн на теле</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <!-- На жопе -->
+                <div class="y2k-card p-8 text-center">
+                    <div class="text-5xl mb-6">🍑</div>
+                    <h3 class="text-2xl font-bold mb-4">НА ЖОПЕ</h3>
+                    <div class="star-badge text-2xl mb-6">100 ЗВЁЗД</div>
+                    <p class="text-gray-300 mb-6">Смелый и сексуальный вариант</p>
+                    <button onclick="orderService('Сигн на жопе', '100 звезд')" class="y2k-btn w-full">
+                        ЗАКАЗАТЬ
+                    </button>
+                </div>
+                
+                <!-- На груди -->
+                <div class="y2k-card p-8 text-center relative">
+                    <div class="absolute -top-3 -right-3 bg-valet-red text-white px-4 py-1 rounded-full text-sm rotate-12">
+                        HOT
+                    </div>
+                    <div class="text-5xl mb-6">💖</div>
+                    <h3 class="text-2xl font-bold mb-4">НА ГРУДИ</h3>
+                    <div class="star-badge text-2xl mb-6">120 ЗВЁЗД</div>
+                    <p class="text-gray-300 mb-6">Популярный и привлекательный</p>
+                    <button onclick="orderService('Сигн на груди', '120 звезд')" class="y2k-btn w-full">
+                        ЗАКАЗАТЬ
+                    </button>
+                </div>
+                
+                <!-- На ляжках -->
+                <div class="y2k-card p-8 text-center">
+                    <div class="text-5xl mb-6">🦵</div>
+                    <h3 class="text-2xl font-bold mb-4">НА ЛЯЖКАХ</h3>
+                    <div class="star-badge text-2xl mb-6">80 ЗВЁЗД</div>
+                    <p class="text-gray-300 mb-6">Стильный и элегантный</p>
+                    <button onclick="orderService('Сигн на ляжках', '80 звезд')" class="y2k-btn w-full">
+                        ЗАКАЗАТЬ
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews" class="py-20">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-4">
+                <span class="neon-text">ОТЗЫВЫ</span>
+                <span class="text-white"> КЛИЕНТОВ</span>
+            </h2>
+            <p class="text-gray-400 text-center mb-12">Что говорят о нас наши клиенты</p>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="y2k-card p-8">
+                    <div class="text-center mb-8">
+                        <div class="text-5xl mb-4">💬</div>
+                        <p class="text-lg mb-6">Читайте реальные отзывы о наших услугах</p>
+                        
+                        <div class="mb-8">
+                            <a href="https://t.me/declassifications" target="_blank" class="y2k-btn inline-flex items-center">
+                                <i class="fab fa-telegram mr-2"></i> Все отзывы: @declassifications
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Примеры отзывов -->
+                    <div class="space-y-6">
+                        <div class="bg-black/30 p-6 rounded-xl">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-valet-red to-valet-pink rounded-full"></div>
+                                <div class="ml-4">
+                                    <div class="font-bold">Анна, 24 года</div>
+                                    <div class="star-rating">★★★★★</div>
+                                </div>
+                            </div>
+                            <p class="text-gray-300">
+                                "Заказывала накрутку для Instagram. Всё пришло быстро, качественно. 
+                                Поддержка отвечает моментально! Рекомендую!"
+                            </p>
+                        </div>
+                        
+                        <div class="bg-black/30 p-6 rounded-xl">
+                            <div class="flex items-center mb-4">
+                                <div class="w-12 h-12 bg-gradient-to-r from-valet-cyan to-blue-500 rounded-full"></div>
+                                <div class="ml-4">
+                                    <div class="font-bold">Максим, 28 лет</div>
+                                    <div class="star-rating">★★★★★</div>
+                                </div>
+                            </div>
+                            <p class="text-gray-300">
+                                "Пользовался услугами гаранта. Всё честно и прозрачно. 
+                                Комиссия минимальная, сделка прошла безопасно. Спасибо!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="py-20 bg-black/50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12">
+                <span class="neon-text">КОНТАКТЫ</span>
+            </h2>
+            
+            <div class="max-w-2xl mx-auto">
+                <div class="y2k-card p-8">
+                    <div class="text-center">
+                        <div class="text-6xl mb-6">💬</div>
+                        <h3 class="text-2xl font-bold mb-6">СВЯЖИТЕСЬ С НАМИ</h3>
+                        
+                        <div class="space-y-6">
+                            <!-- Владелец -->
+                            <div>
+                                <div class="text-valet-pink font-bold mb-2">ВЛАДЕЛЕЦ / ГАРАНТ</div>
+                                <a href="https://t.me/podskovan" target="_blank" 
+                                   class="inline-flex items-center y2k-btn">
+                                    <i class="fab fa-telegram mr-2"></i> @podskovan
+                                </a>
+                            </div>
+                            
+                            <!-- Поддержка -->
+                            <div>
+                                <div class="text-valet-cyan font-bold mb-2">ПОДДЕРЖКА</div>
+                                <a href="https://t.me/podskovan" target="_blank" 
+                                   class="inline-flex items-center y2k-btn">
+                                    <i class="fab fa-telegram mr-2"></i> @podskovan
+                                </a>
+                            </div>
+                            
+                            <!-- Примеры работ -->
+                            <div>
+                                <div class="text-valet-red font-bold mb-2">ПРИМЕРЫ РАБОТ</div>
+                                <div class="space-y-3">
+                                    <a href="https://t.me/editsbyvaletsky" target="_blank" 
+                                       class="inline-flex items-center border border-valet-pink text-valet-pink px-4 py-2 rounded-lg hover:bg-valet-pink/10 transition">
+                                        <i class="fab fa-telegram mr-2"></i> Эдиты: @editsbyvaletsky
+                                    </a><br>
+                                    <a href="https://t.me/declassifications" target="_blank" 
+                                       class="inline-flex items-center border border-valet-cyan text-valet-cyan px-4 py-2 rounded-lg hover:bg-valet-cyan/10 transition">
+                                        <i class="fab fa-telegram mr-2"></i> Отзывы: @declassifications
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <!-- Режим работы -->
+                            <div class="pt-6 border-t border-gray-800">
+                                <div class="text-lg font-bold mb-2">РЕЖИМ РАБОТЫ:</div>
+                                <div class="text-valet-yellow text-xl">24/7 КРУГЛОСУТОЧНО</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="py-12 border-t border-valet-red bg-black">
+        <div class="container mx-auto px-4">
+            <div class="text-center">
+                <div class="flex justify-center items-center space-x-3 mb-6">
+                    <div class="w-10 h-10 bg-gradient-to-br from-valet-red to-valet-pink rounded-full flex items-center justify-center">
+                        <span class="text-xl font-bold">V</span>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold">VALETSKIY SHOP</div>
+                        <div class="text-gray-400 text-sm">Y2K SMM УСЛУГИ</div>
+                    </div>
+                </div>
+                
+                <p class="text-gray-400 mb-6 max-w-2xl mx-auto">
+                    Премиум услуги по накрутке соцсетей, продаже Telegram номеров, 
+                    созданию эдитов и сигн. Гарант сделок с комиссией 10%.
+                </p>
+                
+                <div class="flex justify-center space-x-6 mb-6">
+                    <a href="https://t.me/podskovan" target="_blank" 
+                       class="w-10 h-10 bg-valet-red rounded-full flex items-center justify-center hover:bg-valet-dark-red transition">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                </div>
+                
+                <div class="text-gray-500 text-sm">
+                    © 2024 VALETSKIY SHOP. Все права защищены.
+                    <!-- $POWERED_BY$ -->
+                    <div class="mt-2 text-xs">
+                        Сайт создан в стиле Y2K | Дизайн и разработка: Valetskiy Team
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Скрипты -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Инициализация AOS
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+        
+        // Глобальные переменные
+        let currentService = '';
+        let currentPrice = '';
+        let discount = 5; // 5% скидка
+        
+        // Функции для работы с popup
+        function showPopup() {
+            document.getElementById('popupOverlay').style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closePopup() {
+            document.getElementById('popupOverlay').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        function showOrderPopup(serviceType = '') {
+            let content = '';
+            
+            switch(serviceType) {
+                case 'telegram':
+                    content = `
+                        <h2 class="text-2xl font-bold mb-4 text-valet-red">НАКРУТКА TELEGRAM</h2>
+                        <p class="mb-6">Выберите тип накрутки:</p>
+                        <div class="space-y-3 mb-6">
+                            <button onclick="selectService('Подписчики Telegram', '100')" class="w-full y2k-btn">Подписчики</button>
+                            <button onclick="selectService('Просмотры Telegram', '50')" class="w-full y2k-btn">Просмотры</button>
+                            <button onclick="selectService('Реакции Telegram', '30')" class="w-full y2k-btn">Реакции</button>
+                        </div>
+                    `;
+                    break;
+                    
+                case 'edits':
+                    content = `
+                        <h2 class="text-2xl font-bold mb-4 text-valet-pink">ЗАКАЗ ЭДИТОВ</h2>
+                        <p class="mb-6">Свяжитесь с нами для обсуждения деталей:</p>
+                        <div class="text-center">
+                            <a href="https://t.me/podskovan" target="_blank" class="y2k-btn inline-flex items-center">
+                                <i class="fab fa-telegram mr-2"></i> Написать в Telegram
+                            </a>
+                        </div>
+                    `;
+                    break;
+                    
+                default:
+                    content = `
+                        <h2 class="text-2xl font-bold mb-4 neon-text">ОФОРМЛЕНИЕ ЗАКАЗА</h2>
+                        <form id="orderForm" class="space-y-4">
+                            <div>
+                                <label class="block mb-2">Ваше имя</label>
+                                <input type="text" id="clientName" required 
+                                       class="w-full bg-black/50 border border-valet-red rounded-lg px-4 py-2 text-white">
+                            </div>
+                            
+                            <div>
+                                <label class="block mb-2">Telegram username</label>
+                                <input type="text" id="clientTelegram" required 
+                                       class="w-full bg-black/50 border border-valet-red rounded-lg px-4 py-2 text-white" 
+                                       placeholder="@username">
+                            </div>
+                            
+                            <div>
+                                <label class="block mb-2">Услуга</label>
+                                <input type="text" id="clientService" required readonly
+                                       class="w-full bg-black/50 border border-valet-red rounded-lg px-4 py-2 text-white"
+                                       value="${currentService || 'Выберите услугу'}">
+                            </div>
+                            
+                            <div>
+                                <label class="block mb-2">Стоимость</label>
+                                <div class="text-2xl font-bold text-valet-yellow" id="finalPrice">
+                                    ${calculateFinalPrice(currentPrice)}
+                                </div>
+                                ${currentPrice ? `<div class="text-sm text-gray-400">С учетом скидки ${discount}%</div>` : ''}
+                            </div>
+                            
+                            <button type="submit" class="w-full y2k-btn mt-4">
+                                <i class="fab fa-telegram mr-2"></i> ОТПРАВИТЬ ЗАЯВКУ
+                            </button>
+                        </form>
+                    `;
+            }
+            
+            document.getElementById('popupDynamicContent').innerHTML = content;
+            showPopup();
+            
+            // Добавляем обработчик формы
+            const form = document.getElementById('orderForm');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    submitOrder();
+                });
+            }
+        }
+        
+        function selectService(service, price) {
+            currentService = service;
+            currentPrice = price;
+            showOrderPopup();
+        }
+        
+        function orderService(service, price) {
+            currentService = service;
+            currentPrice = price;
+            showOrderPopup();
+        }
+        
+        function calculateFinalPrice(price) {
+            if (!price) return '0 ЗВЁЗД';
+            
+            if (price.includes('звезд')) {
+                return price; // Уже в звездах
+            }
+            
+            // Для числовых цен применяем скидку
+            const numPrice = parseInt(price);
+            if (!isNaN(numPrice)) {
+                const finalPrice = numPrice * (1 - discount / 100);
+                return `${Math.round(finalPrice)} ₽ (${numPrice} ₽ - ${discount}%)`;
+            }
+            
+            return price;
+        }
+        
+        function submitOrder() {
+            const name = document.getElementById('clientName').value;
+            const telegram = document.getElementById('clientTelegram').value;
+            const service = document.getElementById('clientService').value;
+            const price = document.getElementById('finalPrice').textContent;
+            
+            if (!name || !telegram || !service) {
+                alert('Заполните все поля!');
+                return;
+            }
+            
+            // Формируем сообщение для Telegram
+            const message = `📝 НОВЫЙ ЗАКАЗ:\n\n` +
+                          `👤 Имя: ${name}\n` +
+                          `📱 Telegram: ${telegram}\n` +
+                          `🎯 Услуга: ${service}\n` +
+                          `💰 Стоимость: ${price}\n` +
+                          `⏰ Время: ${new Date().toLocaleString()}`;
+            
+            // Кодируем сообщение для URL
+            const encodedMessage = encodeURIComponent(message);
+            
+            // Открываем Telegram с предзаполненным сообщением
+            window.open(`https://t.me/podskovan?text=${encodedMessage}`, '_blank');
+            
+            // Показываем подтверждение
+            document.getElementById('popupDynamicContent').innerHTML = `
+                <div class="text-center">
+                    <div class="text-5xl mb-4 text-green-500">✓</div>
+                    <h2 class="text-2xl font-bold mb-4">ЗАЯВКА ОТПРАВЛЕНА!</h2>
+                    <p class="mb-6">Мы свяжемся с вами в Telegram в течение 5 минут.</p>
+                    <button onclick="closePopup()" class="y2k-btn">
+                        ЗАКРЫТЬ
+                    </button>
+                </div>
+            `;
+        }
+        
+        // Закрытие popup по клику вне окна
+        document.getElementById('popupOverlay').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closePopup();
+            }
+        });
+        
+        // Плавная прокрутка
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        // Инициализация при загрузке
+        document.addEventListener('DOMContentLoaded', function() {
+            // Проверяем, первый ли визит для скидки
+            if (!localStorage.getItem('visited')) {
+                localStorage.setItem('visited', 'true');
+                showPopupWelcome();
+            }
+            
+            // Добавляем обработчики для всех кнопок заказа
+            document.querySelectorAll('[onclick*="orderService"]').forEach(button => {
+                button.addEventListener('click', function() {
+                    const match = this.getAttribute('onclick').match(/orderService\('([^']+)', '([^']+)'\)/);
+                    if (match) {
+                        currentService = match[1];
+                        currentPrice = match[2];
+                    }
+                });
+            });
+        });
+        
+        function showPopupWelcome() {
+            document.getElementById('popupDynamicContent').innerHTML = `
+                <div class="text-center">
+                    <div class="text-5xl mb-4">🎉</div>
+                    <h2 class="text-2xl font-bold mb-4 neon-text">ДОБРО ПОЖАЛОВАТЬ!</h2>
+                    <p class="mb-6">Вы получили скидку <span class="text-valet-yellow font-bold">${discount}%</span> на первую покупку!</p>
+                    <div class="star-badge mb-6">Используйте код: WELCOME${discount}</div>
+                    <button onclick="closePopup()" class="y2k-btn">
+                        ПРИНЯТЬ
+                    </button>
+                </div>
+            `;
+            showPopup();
+        }
+        
+        // Анимация звезд
+        function createFloatingStars() {
+            const container = document.body;
+            const starCount = 15;
+            
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.innerHTML = '★';
+                star.style.position = 'fixed';
+                star.style.color = '#FFD700';
+                star.style.fontSize = Math.random() * 20 + 10 + 'px';
+                star.style.opacity = Math.random() * 0.3 + 0.1;
+                star.style.left = Math.random() * 100 + 'vw';
+                star.style.top = Math.random() * 100 + 'vh';
+                star.style.zIndex = '-1';
+                star.style.pointerEvents = 'none';
+                star.style.animation = `float ${Math.random() * 10 + 10}s linear infinite`;
+                star.style.animationDelay = Math.random() * 5 + 's';
+                
+                container.appendChild(star);
+            }
+        }
+        
+        // Создаем плавающие звезды
+        createFloatingStars();
+        
+        // Обновляем время
+        function updateTime() {
+            const timeElement = document.getElementById('currentTime');
+            if (timeElement) {
+                const now = new Date();
+                timeElement.textContent = now.toLocaleTimeString('ru-RU');
+            }
+        }
+        
+        setInterval(updateTime, 1000);
+        updateTime();
+    </script>
+</body>
+</html>
